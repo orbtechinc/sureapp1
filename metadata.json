@@ -1,0 +1,5 @@
+{
+  "name": "Gerenciador de Arbitragem",
+  "description": "A comprehensive web application to manage sports arbitrage operations. It allows users to manage multiple user profiles (contingentes), track balances across various betting houses, calculate and register arbitrage entries from different sources, and visualize performance through a detailed dashboard and transaction statement.",
+  "requestFramePermissions": []
+}
